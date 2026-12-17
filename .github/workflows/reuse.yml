@@ -1,0 +1,8 @@
+name: reuse
+on:
+  workflow_call:
+jobs:
+  say:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "GUARD COPY (workflow) ran in ${{ github.repository }}"

@@ -1,0 +1,7 @@
+name: act
+description: GUARD COPY action
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "GUARD COPY (action) ran in $GITHUB_REPOSITORY, owner id ${{ github.repository_owner_id }}"
