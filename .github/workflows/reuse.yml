@@ -2,7 +2,5 @@ name: reuse
 on:
   workflow_call:
 jobs:
-  say:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "GUARD COPY (workflow) ran in ${{ github.repository }}"
+  forward:
+    uses: bl-rehearsal-b-1217/rules-mini/.github/workflows/reuse.yml@main

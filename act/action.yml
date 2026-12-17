@@ -1,7 +1,6 @@
 name: act
-description: GUARD COPY action
+description: forwarding action
 runs:
   using: composite
   steps:
-    - shell: bash
-      run: echo "GUARD COPY (action) ran in $GITHUB_REPOSITORY, owner id ${{ github.repository_owner_id }}"
+    - uses: bl-rehearsal-b-1217/rules-mini/act@main
